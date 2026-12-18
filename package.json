@@ -1,0 +1,53 @@
+{
+  "name": "spotify_sample",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx server.ts",
+    "build": "esbuild server.ts scripts/migrate.ts --bundle --platform=node --format=esm --packages=external --target=node22 --outdir=dist",
+    "migrate": "node dist/scripts/migrate.js",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:e2e": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.1192.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "expres": "^0.0.5",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "esbuild": "^0.28.2",
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2",
+    "ts-jest": "^29.4.15",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abishree-v/spotify_clone.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abishree-v/spotify_clone/issues"
+  },
+  "homepage": "https://github.com/abishree-v/spotify_clone#readme"
+}
